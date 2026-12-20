@@ -19,42 +19,27 @@
       },
       "Microsoft.Windows.SDK.BuildTools": {
         "type": "Direct",
-        "requested": "[10.0.26100.9169, )",
-        "resolved": "10.0.26100.9169",
-        "contentHash": "aFgIz/1WyMVTfdbkWSPiGb/MTiU3ynNUgCIDvJXdVloimUcm064xskrgXqdEjY3yHQgr2YrW7/Xd36pvD8T+ug=="
+        "requested": "[10.0.28000.3231, )",
+        "resolved": "10.0.28000.3231",
+        "contentHash": "Dhd/fRMkLrnTMae2lcFbcjjoxv71vNTmNVjQSdxQp4H2rwXnRz7jpSDsY1v3aCRW5BxrtvI3Uz9puWJ3jfvNdw=="
       },
       "Microsoft.WindowsAppSDK": {
         "type": "Direct",
-        "requested": "[2.5.1, )",
-        "resolved": "2.5.1",
-        "contentHash": "WgKPzT1H2s17azODD1jNZje69z1hGz8VSh3bIylTtXHVg7hLyrn8Y+rswFqF41UX8ea7ELeoyqN80zZ6EHwCFA==",
+        "requested": "[2.7.2, )",
+        "resolved": "2.7.2",
+        "contentHash": "EgwbHXCnimZNTVc66Byykccoiq4RFD7RD0FWI+eoKtWPeAFrVK5O4KP+H0kI+WkO9c/qbAXPBUrJsDXNAN9oIw==",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.AI": "2.5.5",
-          "Microsoft.WindowsAppSDK.Base": "2.0.4",
-          "Microsoft.WindowsAppSDK.DWrite": "2.1.0",
-          "Microsoft.WindowsAppSDK.Foundation": "2.3.12",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.1.9",
-          "Microsoft.WindowsAppSDK.ML": "2.1.94",
-          "Microsoft.WindowsAppSDK.Runtime": "[2.5.1]",
-          "Microsoft.WindowsAppSDK.Search": "2.5.5",
-          "Microsoft.WindowsAppSDK.Widgets": "2.0.5",
-          "Microsoft.WindowsAppSDK.WinUI": "2.3.9"
+          "Microsoft.WindowsAppSDK.AI": "2.7.2",
+          "Microsoft.WindowsAppSDK.Base": "[2.7.2]",
+          "Microsoft.WindowsAppSDK.DWrite": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.2",
+          "Microsoft.WindowsAppSDK.ML": "2.7.2",
+          "Microsoft.WindowsAppSDK.Runtime": "[2.7.2]",
+          "Microsoft.WindowsAppSDK.Search": "2.7.2",
+          "Microsoft.WindowsAppSDK.Widgets": "2.7.2",
+          "Microsoft.WindowsAppSDK.WinUI": "2.7.2"
         }
-      },
-      "MessagePack.Annotations": {
-        "type": "Transitive",
-        "resolved": "3.1.12",
-        "contentHash": "LdI67sY7F3KK+JsrG02+DP1XFkowaZSoyfL2M88hjm1MOOsjf8amBLAJolV+zxoPUZf3uGbKzq1cMQD8PlpSpA=="
-      },
-      "MessagePackAnalyzer": {
-        "type": "Transitive",
-        "resolved": "3.1.12",
-        "contentHash": "iNSNatPh6bafRUbkQKlClExjpPpd8hiZgfZsodGf7bheIlkizGbMzsJ2mPui8jOHRe4Ky9eg5ou/fFzI7CT3fg=="
-      },
-      "Microsoft.NET.StringTools": {
-        "type": "Transitive",
-        "resolved": "17.11.4",
-        "contentHash": "mudqUHhNpeqIdJoUx2YDWZO/I9uEDYVowan89R6wsomfnUJQk6HteoQTlNjZDixhT2B4IXMkMtgZtoceIjLRmA=="
       },
       "Microsoft.Web.WebView2": {
         "type": "Transitive",
@@ -63,8 +48,8 @@
       },
       "Microsoft.Windows.AI.MachineLearning": {
         "type": "Transitive",
-        "resolved": "2.1.74",
-        "contentHash": "/Z1yAQ0J53eD1RrOl5anTDS0UQOgneERY//hLljwGcWeUX9ynCvOl5qUxAsfWvwsZZGcvV4WKjAvnAtA6N5i+w==",
+        "resolved": "2.5.103",
+        "contentHash": "RgkGZ7jSxZCtg72QmOAWypGdChHKB3rIv+lMwORhoxrrlZWkYoO3EkY2msCDq9u31kkWfdZ8I4TygYV+X48wwg==",
         "dependencies": {
           "System.Numerics.Tensors": "9.0.0"
         }
@@ -76,17 +61,17 @@
       },
       "Microsoft.WindowsAppSDK.AI": {
         "type": "Transitive",
-        "resolved": "2.5.5",
-        "contentHash": "f6XA05BsTAmDDsWGiFQdcAujNlbET5QbqxhBo7iHPJJix+RJajXKv1XlO19M78GtEpi2AYGEv08dPxER8ESYAw==",
+        "resolved": "2.7.2",
+        "contentHash": "PZui6EnJBhntWbU1ycEjW9+nbkKT2Q8fYRD8anpb5T7AV5kahKRZ239sbXKV9dJqGeaLveWkEnUzz1ajh0Jzkw==",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.0.4",
-          "Microsoft.WindowsAppSDK.Foundation": "2.3.12"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         }
       },
       "Microsoft.WindowsAppSDK.Base": {
         "type": "Transitive",
-        "resolved": "2.0.4",
-        "contentHash": "QXSy2llX2/Bx9dYWGUEsb10F40q94ZiDnPMzqa2/qRmTG4y9EXxGp6uHITb7c0b4FCa+6KFBlgh6D53M0QEMEg==",
+        "resolved": "2.7.2",
+        "contentHash": "ltXVvJ/8ewrkDuJmv3fxP2xFzFy0vi/nAIC3EWpj3nJq3EBa3hYzGbemoQ+aPeIsThSxKFGZyC41f7Ue4dlwZw==",
         "dependencies": {
           "Microsoft.Windows.SDK.BuildTools": "10.0.26100.4654",
           "Microsoft.Windows.SDK.BuildTools.MSIX": "1.7.251221100"
@@ -94,75 +79,80 @@
       },
       "Microsoft.WindowsAppSDK.DWrite": {
         "type": "Transitive",
-        "resolved": "2.1.0",
-        "contentHash": "dgix7NSeo7Z8SZPyrsOqYm/6OUvBveHCiVyorYecmtDYoZW26dJ6/i9yveIxgWvmFpgfKXPeIuQBCvhbetHiYg==",
+        "resolved": "2.7.2",
+        "contentHash": "8Yygq0sDPKMRESda0SBZ3DjDWV5NLcksVh80Z64jWS/woBYMzyzfnCcT1iqZYOuD0L6LWahgkJuSxTU38J/nJw==",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.0.3"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         }
       },
       "Microsoft.WindowsAppSDK.Foundation": {
         "type": "Transitive",
-        "resolved": "2.3.12",
-        "contentHash": "UflrNbXoZmHPt8lLGDk4gQ+yoGfQlCHd3TVTy7YwCMZ/aVGWAiLDqGCEjtWmNsI8ySy6imx3ZlenKfd2/VMPEg==",
+        "resolved": "2.7.2",
+        "contentHash": "z650won19pptiQXR4qlYiCXmiDBMnVxPPEvp0HlOuYRAxZYX9LbjW0F+ZNbGNnNTwwWQIVNgIUj54rgHdDIq9A==",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.0.4",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.1.8"
+          "Microsoft.WindowsAppSDK.Base": "[2.7.2, 3.0.0)",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "[2.7.2, 3.0.0)"
         }
       },
       "Microsoft.WindowsAppSDK.InteractiveExperiences": {
         "type": "Transitive",
-        "resolved": "2.1.9",
-        "contentHash": "59nvb3pQYsBTTGrobeHkB4bkxASHtpaORJl7r6Zvg8PSIDCupEZTPKrIhnUknHDGfAtuBsnORjgvRi2WXGaRhA==",
+        "resolved": "2.7.2",
+        "contentHash": "x0S1gMmlseseHdSa3fGii7iBwnaCoDT1hrovdigqs5y4cRFnM/sP9uavQIg2ScNXTigAYWMV7pfoLg/6HpQ5zA==",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.0.4"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         }
       },
       "Microsoft.WindowsAppSDK.ML": {
         "type": "Transitive",
-        "resolved": "2.1.94",
-        "contentHash": "b21CWVubc3WqWNJ9+fy7n+s83LgwBpIzYrOuSUmHAqPB0pH+ttjgiknnDA/oF7wCbjiaUb4KDXVV7Mya3f18Ug==",
+        "resolved": "2.7.2",
+        "contentHash": "c/WQN7EJ1rHXfLW9odm2uuiEneoSzZhL/h1EHyLqLRt4craBr49Zt5n1QBaPSx9ChI5vVpkBhD2E9ohFq40RjQ==",
         "dependencies": {
-          "Microsoft.Windows.AI.MachineLearning": "[2.1.74, 3.0.0)",
-          "Microsoft.WindowsAppSDK.Base": "2.0.4",
-          "Microsoft.WindowsAppSDK.Foundation": "2.3.12"
+          "Microsoft.Windows.AI.MachineLearning": "[2.5.103, 3.0.0)",
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         }
       },
       "Microsoft.WindowsAppSDK.Runtime": {
         "type": "Transitive",
-        "resolved": "2.5.1",
-        "contentHash": "EDzGf6Tq9njNfNsTfqKdiwmSzFF/caHItuDa99UTQiOvLXwOjCL1k75/PMLSoHbCo1cSlHh/sSqZVssJ/Z0NzA==",
+        "resolved": "2.7.2",
+        "contentHash": "tG5OZiGzpaOwnNVHEb9YKTV7Zehaok0zTRY0qIdoEn1v+ESa8+/zsbvA/lfD1Q5y6bs+3XyX0ELBN58IzU6xWQ==",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.0.4"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         }
       },
       "Microsoft.WindowsAppSDK.Search": {
         "type": "Transitive",
-        "resolved": "2.5.5",
-        "contentHash": "uvYkXi9TB4rk/kgWn5XHEkMNMU+xhjY+S0QWsxEs8wYT/dXAjfHvW30+JVoW/THZ/9jIMinEn4gliCSVRFV0Sw==",
+        "resolved": "2.7.2",
+        "contentHash": "fl3nYUcVRJ9JhyQ4ly1MRNjeMvwoHzEDdQp7rHrwxOvLdu7DKk8SiuLgzBqlQRS7im8IKm6Q+m4aCOfOCdQbCQ==",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.AI": "[2.5.5]",
-          "Microsoft.WindowsAppSDK.Base": "2.0.4",
-          "Microsoft.WindowsAppSDK.Foundation": "2.3.12"
+          "Microsoft.WindowsAppSDK.AI": "[2.7.2]",
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2"
         }
       },
       "Microsoft.WindowsAppSDK.Widgets": {
         "type": "Transitive",
-        "resolved": "2.0.5",
-        "contentHash": "lRz+8+QU65gV8hRzLVE+GRsPKZ42lnzqkmsw96HzQd/DuFYfr4JYpUU7ZZ5YrkV2EfQe4BCmoRKAeZ3WwalMcg==",
+        "resolved": "2.7.2",
+        "contentHash": "QpqV+pIAc5hhs+btK3YTCyDsWiJaTGE41jSIyxgJ4YGG1sZkEq6fewhCTqzWx4iNASyPXQjttlT/KpqAdhoP4g==",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.0.3"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2"
         }
       },
       "Microsoft.WindowsAppSDK.WinUI": {
         "type": "Transitive",
-        "resolved": "2.3.9",
-        "contentHash": "GiuYUQqMYD5lycT+X2AGX1rlbHU/zf8xoPeZNXZbJj4mZcSr4STsxeRUMxnTUQLAmmjjQaPrTIRjn78vbPhAvg==",
+        "resolved": "2.7.2",
+        "contentHash": "wTQLN18Ft4Y8/l+DF7xFQ6JUwdszBu8EcLofYya3787/GaOjqWku7bxOmbTNWn+SVpUCFa+ZbAXgXc38C3E1GQ==",
         "dependencies": {
           "Microsoft.Web.WebView2": "1.0.3719.77",
-          "Microsoft.WindowsAppSDK.Base": "2.0.4",
-          "Microsoft.WindowsAppSDK.Foundation": "2.3.12",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.1.8"
+          "Microsoft.WindowsAppSDK.Base": "2.7.2",
+          "Microsoft.WindowsAppSDK.Foundation": "2.7.2",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.7.2"
         }
+      },
+      "SerializerFoundation": {
+        "type": "Transitive",
+        "resolved": "1.4.2",
+        "contentHash": "EA0K1OxHMO04Av1UTkuSEOkS2ZEAThACSZKz6HTY5tzCAUOBMAB+mBFLdEhz8VU6FRZ5CSqarsLl04HWBgTmjA=="
       },
       "System.Numerics.Tensors": {
         "type": "Transitive",
@@ -193,18 +183,16 @@
       "mikepdf.protocol": {
         "type": "Project",
         "dependencies": {
-          "MessagePack": "[3.1.12, )"
+          "MessagePack": "[4.1.1, )"
         }
       },
       "MessagePack": {
         "type": "CentralTransitive",
-        "requested": "[3.1.12, )",
-        "resolved": "3.1.12",
-        "contentHash": "m1QEsd59gUj82ji5tEQbZiyjV6y0F7cYfGVhil6pAlNZpyzR7ze9TucMu4lPpi8cZAV8aNl3D9/T9J1HbFz15Q==",
+        "requested": "[4.1.1, )",
+        "resolved": "4.1.1",
+        "contentHash": "K3Nf2mwp+yeFfZpmKrCMiJqrdMIUGrIxp0HwzO7JOfkWz4uxel4A3cczaZP5VOUUFVxmKyfOiwCzaQwQqEl5kw==",
         "dependencies": {
-          "MessagePack.Annotations": "3.1.12",
-          "MessagePackAnalyzer": "3.1.12",
-          "Microsoft.NET.StringTools": "17.11.4"
+          "SerializerFoundation": "1.4.2"
         }
       }
     },
@@ -225,19 +213,19 @@
       },
       "Microsoft.Windows.AI.MachineLearning": {
         "type": "Transitive",
-        "resolved": "2.1.74",
-        "contentHash": "/Z1yAQ0J53eD1RrOl5anTDS0UQOgneERY//hLljwGcWeUX9ynCvOl5qUxAsfWvwsZZGcvV4WKjAvnAtA6N5i+w==",
+        "resolved": "2.5.103",
+        "contentHash": "RgkGZ7jSxZCtg72QmOAWypGdChHKB3rIv+lMwORhoxrrlZWkYoO3EkY2msCDq9u31kkWfdZ8I4TygYV+X48wwg==",
         "dependencies": {
           "System.Numerics.Tensors": "9.0.0"
         }
       },
       "Microsoft.WindowsAppSDK.Foundation": {
         "type": "Transitive",
-        "resolved": "2.3.12",
-        "contentHash": "UflrNbXoZmHPt8lLGDk4gQ+yoGfQlCHd3TVTy7YwCMZ/aVGWAiLDqGCEjtWmNsI8ySy6imx3ZlenKfd2/VMPEg==",
+        "resolved": "2.7.2",
+        "contentHash": "z650won19pptiQXR4qlYiCXmiDBMnVxPPEvp0HlOuYRAxZYX9LbjW0F+ZNbGNnNTwwWQIVNgIUj54rgHdDIq9A==",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.0.4",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.1.8"
+          "Microsoft.WindowsAppSDK.Base": "[2.7.2, 3.0.0)",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "[2.7.2, 3.0.0)"
         }
       }
     },
@@ -258,19 +246,19 @@
       },
       "Microsoft.Windows.AI.MachineLearning": {
         "type": "Transitive",
-        "resolved": "2.1.74",
-        "contentHash": "/Z1yAQ0J53eD1RrOl5anTDS0UQOgneERY//hLljwGcWeUX9ynCvOl5qUxAsfWvwsZZGcvV4WKjAvnAtA6N5i+w==",
+        "resolved": "2.5.103",
+        "contentHash": "RgkGZ7jSxZCtg72QmOAWypGdChHKB3rIv+lMwORhoxrrlZWkYoO3EkY2msCDq9u31kkWfdZ8I4TygYV+X48wwg==",
         "dependencies": {
           "System.Numerics.Tensors": "9.0.0"
         }
       },
       "Microsoft.WindowsAppSDK.Foundation": {
         "type": "Transitive",
-        "resolved": "2.3.12",
-        "contentHash": "UflrNbXoZmHPt8lLGDk4gQ+yoGfQlCHd3TVTy7YwCMZ/aVGWAiLDqGCEjtWmNsI8ySy6imx3ZlenKfd2/VMPEg==",
+        "resolved": "2.7.2",
+        "contentHash": "z650won19pptiQXR4qlYiCXmiDBMnVxPPEvp0HlOuYRAxZYX9LbjW0F+ZNbGNnNTwwWQIVNgIUj54rgHdDIq9A==",
         "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "2.0.4",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "2.1.8"
+          "Microsoft.WindowsAppSDK.Base": "[2.7.2, 3.0.0)",
+          "Microsoft.WindowsAppSDK.InteractiveExperiences": "[2.7.2, 3.0.0)"
         }
       }
     }
